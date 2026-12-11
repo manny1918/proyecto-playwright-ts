@@ -16,21 +16,23 @@ The goal was to give students a simple, hands-on example of how to organise and 
 
 ## Project Structure
 
+```text
 proyecto-playwright-ts/
 │
 ├── .github/
-│   └── workflows/       # GitHub Actions workflows
+│   └── workflows/          # GitHub Actions workflows
 │
-├── pages/               # Page Object Model implementations
+├── pages/                  # Page Object Model implementations
 │
-├── support/             # Reusable support components
+├── support/                # Reusable support components
 │
-├── tests/               # Automated test specifications
+├── tests/                  # Automated test specifications
 │
-├── playwright.config.ts # Playwright configuration
-├── package.json         # Dependencies and npm scripts
-├── package-lock.json
-└── README.md
+├── playwright.config.ts    # Playwright configuration
+├── package.json            # Dependencies and npm scripts
+├── package-lock.json       # Dependency lock file
+└── README.md               # Project documentation
+```
 
 ## Getting Started
 
